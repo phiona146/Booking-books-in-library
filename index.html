@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Library Book Tracker</title>
+
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: "Poppins", sans-serif;
+        background: linear-gradient(135deg, #4c6ef5, #b197fc);
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        color: #fff;
+        text-align: center;
+      }
+
+      h1 {
+        font-size: 2.5rem;
+        margin-bottom: 10px;
+      }
+
+      p {
+        font-size: 1.1rem;
+        margin-bottom: 30px;
+        color: #f1f1f1;
+      }
+
+      .login-box {
+        background: rgba(255, 255, 255, 0.1);
+        padding: 30px;
+        border-radius: 15px;
+        width: 300px;
+        display: none;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+      }
+
+      .login-box input {
+        width: 100%;
+        padding: 10px;
+        margin-top: 10px;
+        border: none;
+        border-radius: 8px;
+        outline: none;
+        font-size: 15px;
+      }
+
+      .phiona {
+        padding: 12px 25px;
+        background: #fff;
+        color: #4c6ef5;
+        border: none;
+        border-radius: 8px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+
+      .phiona:hover {
+        background: #e0e0e0;
+      }
+
+      .enter-phiona {
+        background: #4c6ef5;
+        color: #fff;
+        margin-top: 15px;
+      }
+
+      .enter-phiona:hover {
+        background: #364fc7;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1>Library Book Tracker</h1>
+    <p>Welcome to your digital library system</p>
+
+    <button
+      class="phiona"
+      onclick="document.querySelector('.login-box').style.display='block'"
+    >
+      Login
+    </button>
+
+    <div class="login-box">
+      <form action="home.html" target="blank">
+        <input
+          type="text"
+          name="username"
+          placeholder="Enter your name"
+          required
+        />
+        <button class="enter-btn" type="submit">Enter Library</button>
+      </form>
+    </div>
+  </body>
+</html>
